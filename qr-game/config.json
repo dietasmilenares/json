@@ -1,0 +1,15 @@
+{
+  "schema_version": "1",
+  "project": "qr-game",
+  "registry_path": "qr-game/registry.json",
+  "registry_read_url": "https://raw.githubusercontent.com/dietasmilenares/json/main/qr-game/registry.json",
+  "write_service": {
+    "status": "not_configured",
+    "url": null
+  },
+  "public_registry": {
+    "contains_credentials": false,
+    "contains_balances": false
+  },
+  "economic_rules": "defined_in_app"
+}
