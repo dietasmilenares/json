@@ -1,13 +1,26 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T07:55:37.488Z",
+  "updated_at": "2026-12-12T07:55:39.502Z",
   "users": [
     {
       "id": "0042",
       "public_key": "07ML0vbkqPyJPxn9tOffhGYIBZ9X7An261TW8LNIU_s",
       "created_at": "2026-12-12T07:55:37.488Z",
       "referred_by": null
+    },
+    {
+      "id": "0007",
+      "public_key": "Ja8UOJFeNBpTty3XSRzz1dmDycX62f7s-nGF8uxibJk",
+      "created_at": "2026-12-12T07:55:39.502Z",
+      "referred_by": "0042"
     }
   ],
-  "referrals": []
+  "referrals": [
+    {
+      "event_id": "87985a30-e69c-4ee7-81a5-1aa0f6fd21ea",
+      "referrer_id": "0042",
+      "referee_id": "0007",
+      "created_at": "2026-12-12T07:55:39.502Z"
+    }
+  ]
 }
