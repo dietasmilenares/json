@@ -1,6 +1,13 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T07:51:35.457Z",
-  "users": [],
+  "updated_at": "2026-12-12T07:51:37.856Z",
+  "users": [
+    {
+      "id": "0042",
+      "public_key": "Vk7NLIG4XP7z4524aPBxicwgMFWZg0bw9oudcy-QgeY",
+      "created_at": "2026-12-12T07:51:37.856Z",
+      "referred_by": null
+    }
+  ],
   "referrals": []
 }
