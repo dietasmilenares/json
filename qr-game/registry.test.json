@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T07:52:39.334Z",
+  "updated_at": "2026-12-12T07:52:43.243Z",
   "users": [
     {
       "id": "0042",
@@ -13,6 +13,12 @@
       "public_key": "y97TdCQ5hwMiLstkHgFjtLaKIFJ_s9I9yZFknDdzpWA",
       "created_at": "2026-12-12T07:52:39.334Z",
       "referred_by": "0042"
+    },
+    {
+      "id": "8888",
+      "public_key": "goqJ88pW3B29DwwuwqG3aobRMrxX5IQms-FpwTFLeK0",
+      "created_at": "2026-12-12T07:52:43.243Z",
+      "referred_by": null
     }
   ],
   "referrals": [
