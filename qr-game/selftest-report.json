@@ -1,0 +1,293 @@
+{
+  "worker_script": "qr-game-api",
+  "worker_version": "1.0.0",
+  "run_id": "f31cf5ae-e43e-4bf0-b371-d36a6ee2da98",
+  "run_at": "2026-12-12T07:55:46.942Z",
+  "registry_under_test": "qr-game/registry.test.json",
+  "total": 27,
+  "passed": 26,
+  "failed": 1,
+  "status": "FAILED",
+  "errors": [
+    {
+      "test": "registro: 4 jogadores e 1 indicação no arquivo de teste",
+      "detail": {
+        "users": 3,
+        "referrals": 1
+      }
+    }
+  ],
+  "results": [
+    {
+      "test": "GET / responde 200",
+      "status": "PASS",
+      "detail": 200
+    },
+    {
+      "test": "GET /v1/health responde 200",
+      "status": "PASS",
+      "detail": 200
+    },
+    {
+      "test": "Endpoint /test-write removido (404)",
+      "status": "PASS",
+      "detail": 404
+    },
+    {
+      "test": "check: ID disponível",
+      "status": "PASS",
+      "detail": {
+        "id": "0042",
+        "valid_format": true,
+        "available": true,
+        "registered": false,
+        "reason": "ID_AVAILABLE",
+        "server_time": 1797062137
+      }
+    },
+    {
+      "test": "register: jogador criado (201)",
+      "status": "PASS",
+      "detail": 201
+    },
+    {
+      "test": "check: ID ocupado após registro",
+      "status": "PASS",
+      "detail": {
+        "id": "0042",
+        "valid_format": true,
+        "available": false,
+        "registered": true,
+        "reason": "ID_ALREADY_REGISTERED",
+        "server_time": 1797062138
+      }
+    },
+    {
+      "test": "register: ID duplicado rejeitado (409)",
+      "status": "PASS",
+      "detail": {
+        "code": "ID_ALREADY_REGISTERED",
+        "message": "Este ID já está registrado."
+      }
+    },
+    {
+      "test": "register: indicação criada com zeros à esquerda preservados",
+      "status": "PASS",
+      "detail": {
+        "user": {
+          "id": "0007",
+          "created_at": "2026-12-12T07:55:39.502Z",
+          "referred_by": "0042",
+          "has_public_key": true
+        },
+        "referral": {
+          "event_id": "87985a30-e69c-4ee7-81a5-1aa0f6fd21ea",
+          "referrer_id": "0042",
+          "referee_id": "0007",
+          "created_at": "2026-12-12T07:55:39.502Z"
+        },
+        "commit": "b3a0cbed3ddea66e376fe996e1ef6d0c50b558d4",
+        "server_time": 1797062140
+      }
+    },
+    {
+      "test": "register: autoindicação bloqueada",
+      "status": "PASS",
+      "detail": {
+        "code": "SELF_REFERRAL",
+        "message": "Um jogador não pode indicar a si mesmo."
+      }
+    },
+    {
+      "test": "register: indicador inexistente bloqueado",
+      "status": "PASS",
+      "detail": {
+        "code": "REFERRER_NOT_FOUND",
+        "message": "O ID do indicador não existe."
+      }
+    },
+    {
+      "test": "register: formato de ID inválido bloqueado",
+      "status": "PASS",
+      "detail": {
+        "code": "INVALID_ID_FORMAT",
+        "message": "id deve conter de 4 a 8 dígitos numéricos."
+      }
+    },
+    {
+      "test": "register: ID numérico (não string) bloqueado",
+      "status": "PASS",
+      "detail": {
+        "code": "INVALID_ID_TYPE",
+        "message": "id deve ser string (preserva zeros à esquerda)."
+      }
+    },
+    {
+      "test": "validate: indicação válida",
+      "status": "PASS",
+      "detail": {
+        "valid": true,
+        "reason": "OK",
+        "referrer_exists": true,
+        "referrer": {
+          "id": "0042",
+          "created_at": "2026-12-12T07:55:37.488Z",
+          "referred_by": null,
+          "has_public_key": true
+        }
+      }
+    },
+    {
+      "test": "validate: autoindicação inválida",
+      "status": "PASS",
+      "detail": {
+        "valid": false,
+        "reason": "SELF_REFERRAL",
+        "message": "Um jogador não pode indicar a si mesmo."
+      }
+    },
+    {
+      "test": "validate: ID já registrado",
+      "status": "PASS",
+      "detail": {
+        "valid": false,
+        "reason": "ID_ALREADY_REGISTERED",
+        "message": "O ID do indicado já está registrado.",
+        "referrer_exists": true
+      }
+    },
+    {
+      "test": "sync: indicador recebe evento",
+      "status": "PASS",
+      "detail": {
+        "id": "0042",
+        "events": [
+          {
+            "event_id": "87985a30-e69c-4ee7-81a5-1aa0f6fd21ea",
+            "type": "referral.created",
+            "role": "referrer",
+            "referrer_id": "0042",
+            "referee_id": "0007",
+            "created_at": "2026-12-12T07:55:39.502Z"
+          }
+        ],
+        "count": 1,
+        "total_matching": 1,
+        "cursor": "2026-12-12T07:55:39.502Z",
+        "has_more": false,
+        "server_time": 1797062142
+      }
+    },
+    {
+      "test": "sync: indicado recebe o mesmo evento",
+      "status": "PASS",
+      "detail": {
+        "id": "0007",
+        "events": [
+          {
+            "event_id": "87985a30-e69c-4ee7-81a5-1aa0f6fd21ea",
+            "type": "referral.created",
+            "role": "referee",
+            "referrer_id": "0042",
+            "referee_id": "0007",
+            "created_at": "2026-12-12T07:55:39.502Z"
+          }
+        ],
+        "count": 1,
+        "total_matching": 1,
+        "cursor": "2026-12-12T07:55:39.502Z",
+        "has_more": false,
+        "server_time": 1797062142
+      }
+    },
+    {
+      "test": "segurança: replay de nonce bloqueado",
+      "status": "PASS",
+      "detail": {
+        "first": 200,
+        "second": 401,
+        "code": "REPLAY_DETECTED"
+      }
+    },
+    {
+      "test": "segurança: assinatura de outra chave bloqueada",
+      "status": "PASS",
+      "detail": {
+        "code": "INVALID_SIGNATURE",
+        "message": "Assinatura inválida."
+      }
+    },
+    {
+      "test": "segurança: timestamp expirado bloqueado",
+      "status": "PASS",
+      "detail": {
+        "code": "TIMESTAMP_OUT_OF_WINDOW",
+        "message": "Requisição fora da janela de tempo permitida.",
+        "details": {
+          "window_seconds": 300,
+          "server_time": 1797062143
+        }
+      }
+    },
+    {
+      "test": "idempotência: mesma chave devolve mesma resposta",
+      "status": "PASS",
+      "detail": {
+        "first": 201,
+        "second": 201
+      }
+    },
+    {
+      "test": "auth: rotação de chave",
+      "status": "PASS",
+      "detail": {
+        "id": "0042",
+        "rotated": true,
+        "commit": "f47dea861a69f625fd9b3e9f73deb91b9059c852",
+        "server_time": 1797062146
+      }
+    },
+    {
+      "test": "auth: verificação com nova chave",
+      "status": "PASS",
+      "detail": {
+        "authenticated": true,
+        "id": "0042",
+        "created_at": "2026-12-12T07:55:37.488Z",
+        "referred_by": null,
+        "server_time": 1797062146
+      }
+    },
+    {
+      "test": "auth: chave antiga rejeitada após rotação",
+      "status": "PASS",
+      "detail": 401
+    },
+    {
+      "test": "registro: 4 jogadores e 1 indicação no arquivo de teste",
+      "status": "FAIL",
+      "detail": {
+        "users": 3,
+        "referrals": 1
+      }
+    },
+    {
+      "test": "privacidade: nenhum campo sensível no registro",
+      "status": "PASS",
+      "detail": [
+        "id",
+        "public_key",
+        "created_at",
+        "referred_by",
+        "key_rotated_at"
+      ]
+    },
+    {
+      "test": "schema v2: campos obrigatórios presentes",
+      "status": "PASS",
+      "detail": {
+        "version": 2
+      }
+    }
+  ]
+}
