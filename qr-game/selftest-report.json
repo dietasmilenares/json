@@ -1,8 +1,8 @@
 {
   "worker_script": "qr-game-api",
   "worker_version": "1.0.0",
-  "run_id": "f31cf5ae-e43e-4bf0-b371-d36a6ee2da98",
-  "run_at": "2026-12-12T07:55:46.942Z",
+  "run_id": "a175feb2-2f38-44e1-9ebb-72ae1a374937",
+  "run_at": "2026-12-12T07:56:47.381Z",
   "registry_under_test": "qr-game/registry.test.json",
   "total": 27,
   "passed": 26,
@@ -42,7 +42,7 @@
         "available": true,
         "registered": false,
         "reason": "ID_AVAILABLE",
-        "server_time": 1797062137
+        "server_time": 1797062197
       }
     },
     {
@@ -59,7 +59,7 @@
         "available": false,
         "registered": true,
         "reason": "ID_ALREADY_REGISTERED",
-        "server_time": 1797062138
+        "server_time": 1797062198
       }
     },
     {
@@ -76,18 +76,18 @@
       "detail": {
         "user": {
           "id": "0007",
-          "created_at": "2026-12-12T07:55:39.502Z",
+          "created_at": "2026-12-12T07:56:39.644Z",
           "referred_by": "0042",
           "has_public_key": true
         },
         "referral": {
-          "event_id": "87985a30-e69c-4ee7-81a5-1aa0f6fd21ea",
+          "event_id": "4c3f0f2f-2737-4183-aba2-1891b97fe879",
           "referrer_id": "0042",
           "referee_id": "0007",
-          "created_at": "2026-12-12T07:55:39.502Z"
+          "created_at": "2026-12-12T07:56:39.644Z"
         },
-        "commit": "b3a0cbed3ddea66e376fe996e1ef6d0c50b558d4",
-        "server_time": 1797062140
+        "commit": "40182311d9dca12362e49b6cd899c5a02ff42f80",
+        "server_time": 1797062200
       }
     },
     {
@@ -131,7 +131,7 @@
         "referrer_exists": true,
         "referrer": {
           "id": "0042",
-          "created_at": "2026-12-12T07:55:37.488Z",
+          "created_at": "2026-12-12T07:56:37.436Z",
           "referred_by": null,
           "has_public_key": true
         }
@@ -163,19 +163,19 @@
         "id": "0042",
         "events": [
           {
-            "event_id": "87985a30-e69c-4ee7-81a5-1aa0f6fd21ea",
+            "event_id": "4c3f0f2f-2737-4183-aba2-1891b97fe879",
             "type": "referral.created",
             "role": "referrer",
             "referrer_id": "0042",
             "referee_id": "0007",
-            "created_at": "2026-12-12T07:55:39.502Z"
+            "created_at": "2026-12-12T07:56:39.644Z"
           }
         ],
         "count": 1,
         "total_matching": 1,
-        "cursor": "2026-12-12T07:55:39.502Z",
+        "cursor": "2026-12-12T07:56:39.644Z",
         "has_more": false,
-        "server_time": 1797062142
+        "server_time": 1797062202
       }
     },
     {
@@ -185,19 +185,19 @@
         "id": "0007",
         "events": [
           {
-            "event_id": "87985a30-e69c-4ee7-81a5-1aa0f6fd21ea",
+            "event_id": "4c3f0f2f-2737-4183-aba2-1891b97fe879",
             "type": "referral.created",
             "role": "referee",
             "referrer_id": "0042",
             "referee_id": "0007",
-            "created_at": "2026-12-12T07:55:39.502Z"
+            "created_at": "2026-12-12T07:56:39.644Z"
           }
         ],
         "count": 1,
         "total_matching": 1,
-        "cursor": "2026-12-12T07:55:39.502Z",
+        "cursor": "2026-12-12T07:56:39.644Z",
         "has_more": false,
-        "server_time": 1797062142
+        "server_time": 1797062202
       }
     },
     {
@@ -225,7 +225,7 @@
         "message": "Requisição fora da janela de tempo permitida.",
         "details": {
           "window_seconds": 300,
-          "server_time": 1797062143
+          "server_time": 1797062203
         }
       }
     },
@@ -243,8 +243,8 @@
       "detail": {
         "id": "0042",
         "rotated": true,
-        "commit": "f47dea861a69f625fd9b3e9f73deb91b9059c852",
-        "server_time": 1797062146
+        "commit": "e0c9b59029b8d05cb1468725dbbe6cd1e8a95c27",
+        "server_time": 1797062206
       }
     },
     {
@@ -253,9 +253,9 @@
       "detail": {
         "authenticated": true,
         "id": "0042",
-        "created_at": "2026-12-12T07:55:37.488Z",
+        "created_at": "2026-12-12T07:56:37.436Z",
         "referred_by": null,
-        "server_time": 1797062146
+        "server_time": 1797062206
       }
     },
     {
