@@ -1,15 +1,32 @@
 {
-  "schema_version": "1",
+  "schema_version": 2,
   "project": "qr-game",
   "registry_path": "qr-game/registry.json",
   "registry_read_url": "https://raw.githubusercontent.com/dietasmilenares/json/main/qr-game/registry.json",
   "write_service": {
-    "status": "not_configured",
-    "url": null
+    "status": "deployed_reported",
+    "url": "https://qr-game-api.dietasmilenares.workers.dev",
+    "api_version": "1.2.0",
+    "authentication": "ECDSA P-256 / SHA-256",
+    "health_path": "/v1/health"
   },
   "public_registry": {
     "contains_credentials": false,
-    "contains_balances": false
+    "contains_balances": false,
+    "contains_pseudonymous_ids": true,
+    "contains_public_keys": true,
+    "contains_referral_relationships": true
   },
-  "economic_rules": "defined_in_app"
+  "economic_rules": "defined_in_app",
+  "validation": {
+    "status": "internal_tests_passed",
+    "tested_worker_version": "1.1.1",
+    "report_path": "qr-game/selftest-report.json",
+    "run_id": "11bfe608-c707-4ebc-86c1-55f23af5e7eb",
+    "passed": 30,
+    "failed": 0,
+    "production_healthcheck": "reported_by_cloudflare_agent",
+    "android_integration": "pending",
+    "public_release_privacy_review": "pending"
+  }
 }

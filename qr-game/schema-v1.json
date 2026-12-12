@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QR Friends public registry v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "users",
+    "referrals"
+  ],
+  "properties": {
+    "version": {
+      "const": "1"
+    },
+    "users": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9]{4,8}$"
+          },
+          "public_alias": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 40
+          }
+        }
+      }
+    },
+    "referrals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "event_id",
+          "referrer_id",
+          "referred_id",
+          "status"
+        ],
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "referrer_id": {
+            "type": "string",
+            "pattern": "^[0-9]{4,8}$"
+          },
+          "referred_id": {
+            "type": "string",
+            "pattern": "^[0-9]{4,8}$"
+          },
+          "status": {
+            "const": "validated"
+          }
+        }
+      }
+    }
+  }
+}

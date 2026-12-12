@@ -1,16 +1,28 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "QR Friends public registry v1",
+  "title": "QR Friends public registry v2",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "version",
+    "updated_at",
     "users",
     "referrals"
   ],
   "properties": {
     "version": {
-      "const": "1"
+      "const": 2
+    },
+    "updated_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
     "users": {
       "type": "array",
@@ -18,19 +30,39 @@
         "type": "object",
         "additionalProperties": false,
         "required": [
-          "id"
+          "id",
+          "public_key",
+          "created_at",
+          "referred_by"
         ],
         "properties": {
           "id": {
             "type": "string",
             "pattern": "^[0-9]{4,8}$"
           },
-          "public_alias": {
-            "type": [
-              "string",
-              "null"
-            ],
-            "maxLength": 40
+          "public_key": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{87}$",
+            "description": "Uncompressed P-256 public point, 65 bytes, base64url without padding; validate point and decoded length in application."
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "referred_by": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9]{4,8}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "key_rotated_at": {
+            "type": "string",
+            "format": "date-time"
           }
         }
       }
@@ -43,25 +75,25 @@
         "required": [
           "event_id",
           "referrer_id",
-          "referred_id",
-          "status"
+          "referee_id",
+          "created_at"
         ],
         "properties": {
           "event_id": {
             "type": "string",
-            "minLength": 1,
-            "maxLength": 128
+            "format": "uuid"
           },
           "referrer_id": {
             "type": "string",
             "pattern": "^[0-9]{4,8}$"
           },
-          "referred_id": {
+          "referee_id": {
             "type": "string",
             "pattern": "^[0-9]{4,8}$"
           },
-          "status": {
-            "const": "validated"
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
           }
         }
       }
