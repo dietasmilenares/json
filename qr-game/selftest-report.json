@@ -1,18 +1,30 @@
 {
   "worker_script": "qr-game-api",
-  "worker_version": "1.0.0",
-  "run_id": "a175feb2-2f38-44e1-9ebb-72ae1a374937",
-  "run_at": "2026-12-12T07:56:47.381Z",
+  "worker_version": "1.1.0",
+  "auth_algorithm": "ECDSA P-256 / SHA-256",
+  "run_id": "18c82a0f-968f-40ff-8f0f-a49d3302952f",
+  "run_at": "2026-12-12T08:24:08.779Z",
   "registry_under_test": "qr-game/registry.test.json",
-  "total": 27,
-  "passed": 26,
-  "failed": 1,
+  "state_scope": "selftest",
+  "total": 30,
+  "passed": 28,
+  "failed": 2,
   "status": "FAILED",
   "errors": [
     {
-      "test": "registro: 4 jogadores e 1 indicação no arquivo de teste",
+      "test": "concorrência: 5 IDs distintos em paralelo",
+      "detail": [
+        201,
+        201,
+        503,
+        201,
+        201
+      ]
+    },
+    {
+      "test": "registro: 9 jogadores e 1 indicação no arquivo de teste",
       "detail": {
-        "users": 3,
+        "users": 8,
         "referrals": 1
       }
     }
@@ -42,7 +54,7 @@
         "available": true,
         "registered": false,
         "reason": "ID_AVAILABLE",
-        "server_time": 1797062197
+        "server_time": 1797063833
       }
     },
     {
@@ -59,7 +71,7 @@
         "available": false,
         "registered": true,
         "reason": "ID_ALREADY_REGISTERED",
-        "server_time": 1797062198
+        "server_time": 1797063834
       }
     },
     {
@@ -76,18 +88,18 @@
       "detail": {
         "user": {
           "id": "0007",
-          "created_at": "2026-12-12T07:56:39.644Z",
+          "created_at": "2026-12-12T08:23:55.306Z",
           "referred_by": "0042",
           "has_public_key": true
         },
         "referral": {
-          "event_id": "4c3f0f2f-2737-4183-aba2-1891b97fe879",
+          "event_id": "44f9e7a0-8e7d-45a1-962a-bd936a34957b",
           "referrer_id": "0042",
           "referee_id": "0007",
-          "created_at": "2026-12-12T07:56:39.644Z"
+          "created_at": "2026-12-12T08:23:55.306Z"
         },
-        "commit": "40182311d9dca12362e49b6cd899c5a02ff42f80",
-        "server_time": 1797062200
+        "commit": "f468d3d72af7dfa09ae262fa9a555a41289f7c5f",
+        "server_time": 1797063836
       }
     },
     {
@@ -131,7 +143,7 @@
         "referrer_exists": true,
         "referrer": {
           "id": "0042",
-          "created_at": "2026-12-12T07:56:37.436Z",
+          "created_at": "2026-12-12T08:23:53.575Z",
           "referred_by": null,
           "has_public_key": true
         }
@@ -163,19 +175,19 @@
         "id": "0042",
         "events": [
           {
-            "event_id": "4c3f0f2f-2737-4183-aba2-1891b97fe879",
+            "event_id": "44f9e7a0-8e7d-45a1-962a-bd936a34957b",
             "type": "referral.created",
             "role": "referrer",
             "referrer_id": "0042",
             "referee_id": "0007",
-            "created_at": "2026-12-12T07:56:39.644Z"
+            "created_at": "2026-12-12T08:23:55.306Z"
           }
         ],
         "count": 1,
         "total_matching": 1,
-        "cursor": "2026-12-12T07:56:39.644Z",
+        "cursor": "2026-12-12T08:23:55.306Z",
         "has_more": false,
-        "server_time": 1797062202
+        "server_time": 1797063837
       }
     },
     {
@@ -185,20 +197,25 @@
         "id": "0007",
         "events": [
           {
-            "event_id": "4c3f0f2f-2737-4183-aba2-1891b97fe879",
+            "event_id": "44f9e7a0-8e7d-45a1-962a-bd936a34957b",
             "type": "referral.created",
             "role": "referee",
             "referrer_id": "0042",
             "referee_id": "0007",
-            "created_at": "2026-12-12T07:56:39.644Z"
+            "created_at": "2026-12-12T08:23:55.306Z"
           }
         ],
         "count": 1,
         "total_matching": 1,
-        "cursor": "2026-12-12T07:56:39.644Z",
+        "cursor": "2026-12-12T08:23:55.306Z",
         "has_more": false,
-        "server_time": 1797062202
+        "server_time": 1797063837
       }
+    },
+    {
+      "test": "autenticação: assinatura DER (Android) aceita",
+      "status": "PASS",
+      "detail": 200
     },
     {
       "test": "segurança: replay de nonce bloqueado",
@@ -225,7 +242,7 @@
         "message": "Requisição fora da janela de tempo permitida.",
         "details": {
           "window_seconds": 300,
-          "server_time": 1797062203
+          "server_time": 1797063838
         }
       }
     },
@@ -238,13 +255,34 @@
       }
     },
     {
+      "test": "concorrência: 5 IDs distintos em paralelo",
+      "status": "FAIL",
+      "detail": [
+        201,
+        201,
+        503,
+        201,
+        201
+      ]
+    },
+    {
+      "test": "concorrência: mesmo ID em paralelo → exatamente 1 sucesso",
+      "status": "PASS",
+      "detail": [
+        409,
+        201,
+        409,
+        409
+      ]
+    },
+    {
       "test": "auth: rotação de chave",
       "status": "PASS",
       "detail": {
         "id": "0042",
         "rotated": true,
-        "commit": "e0c9b59029b8d05cb1468725dbbe6cd1e8a95c27",
-        "server_time": 1797062206
+        "commit": "403017c1aec0b8f5e50e8c7a994f4ae410b6e0fa",
+        "server_time": 1797063848
       }
     },
     {
@@ -253,9 +291,10 @@
       "detail": {
         "authenticated": true,
         "id": "0042",
-        "created_at": "2026-12-12T07:56:37.436Z",
+        "created_at": "2026-12-12T08:23:53.575Z",
         "referred_by": null,
-        "server_time": 1797062206
+        "auth": "ECDSA P-256 / SHA-256",
+        "server_time": 1797063848
       }
     },
     {
@@ -264,10 +303,10 @@
       "detail": 401
     },
     {
-      "test": "registro: 4 jogadores e 1 indicação no arquivo de teste",
+      "test": "registro: 9 jogadores e 1 indicação no arquivo de teste",
       "status": "FAIL",
       "detail": {
-        "users": 3,
+        "users": 8,
         "referrals": 1
       }
     },
