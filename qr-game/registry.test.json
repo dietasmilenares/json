@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T08:26:37.091Z",
+  "updated_at": "2026-12-12T08:26:38.265Z",
   "users": [
     {
       "id": "0042",
@@ -30,6 +30,12 @@
       "id": "7001",
       "public_key": "BKLDow6CNSKMxNzQx8tSEAP6LGrbqLivXPfTq9FkZG_djA0jZkYfXY-cb2BnGOnhZ-F4Q4mDRv3iyvrqE3ezE_c",
       "created_at": "2026-12-12T08:26:37.091Z",
+      "referred_by": null
+    },
+    {
+      "id": "7005",
+      "public_key": "BCWd9DmzgN0GxRI_KjMfxsK_j3f38U3T9NPNINNIf1BZSGltzWBSsj-g_d7S-kqUdY3rQ2ABgp4WRI3ScaotCz8",
+      "created_at": "2026-12-12T08:26:38.265Z",
       "referred_by": null
     }
   ],
