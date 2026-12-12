@@ -1,12 +1,13 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T08:26:42.379Z",
+  "updated_at": "2026-12-12T08:26:44.754Z",
   "users": [
     {
       "id": "0042",
-      "public_key": "BJMEJMNXH-V0Wm6LfAZiFnKRbxjAF2uqJb8LVMRJdwGW3J5ST5WAZMyE8a0ufhEYU1jM6Cujoz3VY_xAxys6-PQ",
+      "public_key": "BCPQcBmEN4D4NUJsOcdL7-pOCgRz85dpxeHznX8sr4ihog3vYKaR6nAA1zUd0z6tVzteBFyrTGWeSTLcYIi_QtE",
       "created_at": "2026-12-12T08:26:26.795Z",
-      "referred_by": null
+      "referred_by": null,
+      "key_rotated_at": "2026-12-12T08:26:44.754Z"
     },
     {
       "id": "0007",
