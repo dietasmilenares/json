@@ -1,33 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T07:53:55.330Z",
-  "users": [
-    {
-      "id": "0042",
-      "public_key": "s5Pn_0TuJsQ6ipKc59jcnrb0C5xaBnEPV8nk0eDdOQg",
-      "created_at": "2026-12-12T07:53:38.898Z",
-      "referred_by": null,
-      "key_rotated_at": "2026-12-12T07:53:55.330Z"
-    },
-    {
-      "id": "0007",
-      "public_key": "KZJycHmL5pdwpdr7D_4DFAa8BxCC4yJiw3GKbRglYrM",
-      "created_at": "2026-12-12T07:53:43.282Z",
-      "referred_by": "0042"
-    },
-    {
-      "id": "8888",
-      "public_key": "FY6gPx7eWRvnET6Sl181O6YWAbi4CA-N2-LaRKTVByo",
-      "created_at": "2026-12-12T07:53:52.525Z",
-      "referred_by": null
-    }
-  ],
-  "referrals": [
-    {
-      "event_id": "9189fa9d-afbe-4726-bcdb-a7f01bffca4b",
-      "referrer_id": "0042",
-      "referee_id": "0007",
-      "created_at": "2026-12-12T07:53:43.282Z"
-    }
-  ]
+  "updated_at": "2026-12-12T07:54:35.392Z",
+  "users": [],
+  "referrals": []
 }
