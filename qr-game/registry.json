@@ -31,6 +31,12 @@
       "public_key": "BGXYuUhzFKCjBhPHeEv_1LcGAhgvvq4MAJ1rbDqfwhOhPFRI1xVE2Zi1TYuIuQkU7B5rrYNNl8uYGR_H8DkbiPo",
       "created_at": "2026-12-13T17:43:33.018Z",
       "referred_by": null
+    },
+    {
+      "id": "968471",
+      "public_key": "BCzivj56rLgmcnThIMG8HtomJN_SbusSNvxYu-QsD4LL1N0NHvUCpTQyX598S9BsYSGu01dKWaFGC8kj4eCIym0",
+      "created_at": "2026-12-13T20:10:00.018Z",
+      "referred_by": "744623"
     }
   ],
   "referrals": [
@@ -39,7 +45,13 @@
       "referrer_id": "173458",
       "referee_id": "796169",
       "created_at": "2026-12-13T11:11:35.793Z"
+    },
+    {
+      "event_id": "64bd14b3-4f6d-4a02-b792-1fe34425db88",
+      "referrer_id": "744623",
+      "referee_id": "968471",
+      "created_at": "2026-12-13T20:10:00.018Z"
     }
   ],
-  "updated_at": "2026-12-13T17:43:33.018Z"
+  "updated_at": "2026-12-13T20:10:00.018Z"
 }
