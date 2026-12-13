@@ -18,8 +18,21 @@
       "public_key": "BJZS1W7q455rzFop00KuD2ABjeRAMHsQ8R1N-0sUGMskiqamnFzr7W0ZS4DiLtK-eR8jnmxsFvKGv8kcYyfX1PA",
       "created_at": "2026-12-13T10:57:49.003Z",
       "referred_by": null
+    },
+    {
+      "id": "796169",
+      "public_key": "BOFYGKDF0VBEYENtrcGGWHW0Eq-pGTrTY5uFQAFOb5toOFxRb1W4_31bKNTwLCwnyTLEIT2eSvqUk07zecTO9-0",
+      "created_at": "2026-12-13T11:11:35.793Z",
+      "referred_by": "173458"
     }
   ],
-  "referrals": [],
-  "updated_at": "2026-12-13T10:57:49.003Z"
+  "referrals": [
+    {
+      "event_id": "8bd072eb-fbc5-4d4d-a544-cd6d216f31c4",
+      "referrer_id": "173458",
+      "referee_id": "796169",
+      "created_at": "2026-12-13T11:11:35.793Z"
+    }
+  ],
+  "updated_at": "2026-12-13T11:11:35.793Z"
 }
