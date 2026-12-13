@@ -12,8 +12,14 @@
       "public_key": "BN8Z-pk-9tKSJ4AlE-SNA0FjTLA5sVXaRxS978IRnSO3B2WtprNUdD1V4dn1yCoDVmBON6lYeGDDrC2sYr4oVX8",
       "created_at": "2026-12-13T10:37:56.836Z",
       "referred_by": null
+    },
+    {
+      "id": "173458",
+      "public_key": "BJZS1W7q455rzFop00KuD2ABjeRAMHsQ8R1N-0sUGMskiqamnFzr7W0ZS4DiLtK-eR8jnmxsFvKGv8kcYyfX1PA",
+      "created_at": "2026-12-13T10:57:49.003Z",
+      "referred_by": null
     }
   ],
   "referrals": [],
-  "updated_at": "2026-12-13T10:37:56.836Z"
+  "updated_at": "2026-12-13T10:57:49.003Z"
 }
