@@ -289,6 +289,12 @@
       "public_key": "BFgM-u3zyxVkGPlZymFXT67P-85hXwYNZAte8ipiBpaFaJJ7biGkzZnFk0LrHYvNXsKgl7skpSp9ouT2LEq3H9M",
       "created_at": "2026-12-23T07:15:37.718Z",
       "referred_by": "74826319"
+    },
+    {
+      "id": "915896",
+      "public_key": "BELojy0Cp1y9UgCNh_DE8HirCAfH5g0G6ERPwDYtAit679vsLna5SyVJT0GA_Ccu5adY0KjH7IKI2BhGN_yibOo",
+      "created_at": "2026-12-23T17:15:21.905Z",
+      "referred_by": null
     }
   ],
   "referrals": [
@@ -323,7 +329,7 @@
       "created_at": "2026-12-23T07:15:37.718Z"
     }
   ],
-  "updated_at": "2026-12-23T07:15:37.718Z",
+  "updated_at": "2026-12-23T17:15:21.905Z",
   "deleted_users": [
     {
       "id_hash": "59ddd18333e5ca27341c0ec88baf98cf0cc621185e8e563ba7ba2cda6a28b312",
